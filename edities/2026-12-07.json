@@ -1,10 +1,13 @@
 {
   "editie": "2026-12-07",
-  "periode": { "van": "2026-11-30", "tot": "2026-12-07" },
+  "periode": {
+    "van": "2026-11-30",
+    "tot": "2026-12-07"
+  },
   "titel": "Zilver voor Apostolia Antonatou op de 100 meter in Rio",
   "hoofdpunten": [
     {
-      "tekst": "Apostolia Antonatou liep in Rio de Janeiro 11,75 en werd tweede van de wereld bij de scholieren",
+      "tekst": "Apostolia Antonatou liep 11,75 op de 100 meter van de wereldspelen voor scholieren in Rio de Janeiro en werd tweede",
       "bij": "Apostolia Antonatou wint zilver op de 100 meter in Rio de Janeiro"
     },
     {
@@ -12,7 +15,7 @@
       "bij": "Iberia vliegt vanaf 18 juli 2027 drie keer per week van Madrid naar Kefalonia"
     },
     {
-      "tekst": "Bij Sami werd een 53-jarige werknemer dood aangetroffen op een boerderij; de autoriteiten onderzoeken een aanval door een hert",
+      "tekst": "Bij Sami werd een 53-jarige werknemer dood aangetroffen op een boerderij, volgens de eerste berichten na een aanval door een hert; de autoriteiten onderzoeken de zaak",
       "bij": "Werknemer dood aangetroffen op boerderij bij Sami"
     }
   ],
@@ -37,7 +40,7 @@
         {
           "kop": "Veldbrand bij Livadi onder Lixouri in de avond van Sint-Nicolaas",
           "datum": "2026-12-06",
-          "tekst": "Zondagavond 6 december brak even na zes uur brand uit in het gebied Livadi, buiten Lixouri, bij harde wind en strenge kou. Om 18.12 uur stond het voorval als lopend geregistreerd in het automatische meldsysteem van Kefalonia Press, dat is aangesloten op het operatiecentrum van de brandweer in Athene; het ging om open veld in Paliki. Op de beelden van de plek zijn grote vlammen en dichte rook te zien, en vlak bij het vuur de lichten van een voertuig. De kracht van de wind is de grootste zorg, omdat die de brand kan laten uitbreiden. Over de omvang van het vuur en het verloop van het blussen was op dat moment nog niets bevestigd.",
+          "tekst": "Zondagavond 6 december brak even na zes uur brand uit in het gebied Livadi, buiten Lixouri, bij harde wind en strenge kou. Om 18.12 uur stond het voorval als lopend geregistreerd in het automatische meldsysteem van Kefalonia Press, dat is aangesloten op het operatiecentrum van de brandweer in Athene; het ging om open veld in Paliki. Op de beelden van de plek zijn grote vlammen en dichte rook te zien, en vlak bij het vuur de lichten van een voertuig. De kracht van de wind is zorgelijk, omdat die de brand kan laten uitbreiden. Over de omvang van het vuur en het verloop van het blussen was op dat moment nog niets bevestigd.",
           "bron": "Kefalonia Press",
           "link": "https://www.kefaloniapress.gr/topika/astunomiko-deltio/article/915496/fotia-sto-livadi-lixoyrioy-floges-mesa-sti/",
           "foto": {
@@ -47,7 +50,7 @@
           }
         },
         {
-          "kop": "Vijftienjarige uit Erisos is van de beademing af, nog wel op de intensive care",
+          "kop": "Vijftienjarige na ongeluk in Erisos is van de beademing af, nog wel op de intensive care",
           "datum": "2026-12-04",
           "tekst": "De vijftienjarige jongen die zwaargewond raakte bij het ongeluk in Erisos is van de beademing af. Dat is een goed teken, meldt Kefalonia Magazine, maar hij ligt nog op de intensive care van het kinderziekenhuis Aglaia Kyriakou in Athene, heeft nog geen contact met zijn omgeving en wordt nauwlettend gevolgd. Hij zat als bijrijder in de auto die zijn zestienjarige neef bestuurde. Het voertuig raakte op de weg tussen Fiskardo en Assos van de baan, botste tegen bomen en rotsen en sloeg over de kop. Hij werd eerst naar het ziekenhuis van Argostoli gebracht, waar hij aan de beademing werd gelegd, en vanwege de ernst van zijn verwondingen per vliegtuig naar Athene overgebracht.",
           "bron": "Kefalonia Magazine",
@@ -60,9 +63,9 @@
       "emoji": "🎼",
       "items": [
         {
-          "kop": "Half miljoen euro voor twee scholen in Argostoli, leerlingen zitten nog in noodlokalen",
+          "kop": "Argostoli kan half miljoen euro aanvragen voor twee scholen, leerlingen zitten nog in noodlokalen",
           "datum": "2026-12-04",
-          "tekst": "Kamerlid Panagis Kappatos van Nieuwe Democratie maakte bekend dat de gemeente Argostoli is opgenomen in een nieuwe oproep van het ministerie van Binnenlandse Zaken voor reparatie en onderhoud van scholen, met een budget van 500.000 euro voor twee schoolgebouwen. Voorstellen kunnen worden ingediend van 7 december 2026 tot en met 30 juli 2027. Kefalonia Focus noemt elke euro voor schoolgebouwen welkom, maar wijst erop dat leerlingen van het tweede en het derde gymnasium van Argostoli nog altijd les krijgen in geprefabriceerde lokalen, en vraagt om welke twee scholen en welke werken het gaat. De site benadrukt ook dat het geld nog niet is uitgekeerd: het is een mogelijkheid tot financiering, waarvoor eerst een voorstel moet worden ingediend en beoordeeld.",
+          "tekst": "Kamerlid Panagis Kappatos maakte bekend dat de gemeente Argostoli is opgenomen in een nieuwe oproep voor reparatie en onderhoud van scholen, met een budget van 500.000 euro voor twee schoolgebouwen. Voorstellen kunnen worden ingediend van 7 december 2026 tot en met 30 juli 2027. Kefalonia Focus noemt elke euro voor schoolgebouwen welkom, maar wijst erop dat leerlingen van het tweede en het derde gymnasium van Argostoli nog altijd les krijgen in geprefabriceerde lokalen, en vraagt om welke twee scholen en welke werken het gaat. De site benadrukt ook dat het geld nog niet is uitgekeerd: het is een mogelijkheid tot financiering, waarvoor eerst een voorstel moet worden ingediend en beoordeeld.",
           "bron": "Kefalonia Focus",
           "link": "https://kefaloniafocus.com/politics/2026/12/69800/"
         },
@@ -95,7 +98,7 @@
         {
           "kop": "Zeelieden leggen op 21 en 22 december alle schepen stil",
           "datum": "2026-12-05",
-          "tekst": "De Panhelleense Zeemansfederatie PNO houdt op maandag 21 en dinsdag 22 december een landelijke waarschuwingsstaking van 48 uur, voor alle soorten schepen. De staking begint maandag om 00.01 uur en eindigt dinsdag om middernacht; het bestuur nam het besluit unaniem en houdt verdere acties open. Voor Kefalonia en Ithaka raakt het alle veerverbindingen: Kyllini–Poros, Patras–Sami–Ithaka, Astakos–Kefalonia–Ithaka en Argostoli–Lixouri. De federatie eist achterstallig loon en vernieuwing van de cao's en spreekt van grootschalige diefstal van loon van zeelieden op de veerlijnen bij Salamina; het voorstel van de werkgeversbond noemt ze een toonbeeld van provocatie. De rederijen moeten hun aanpassingen en annuleringen nog bekendmaken, en wie op die dagen wil reizen doet er volgens Kefalonia Press goed aan tijdig naar andere data te kijken.",
+          "tekst": "De Panhelleense Zeemansfederatie PNO houdt op maandag 21 en dinsdag 22 december een landelijke waarschuwingsstaking van 48 uur, voor alle soorten schepen. De staking begint maandag om 00.01 uur en eindigt dinsdag om middernacht; het bestuur nam het besluit unaniem en houdt verdere acties open. Verwacht wordt dat het alle veerverbindingen van Kefalonia en Ithaka raakt: Kyllini–Poros, Patras–Sami–Ithaka, Astakos–Kefalonia–Ithaka en Argostoli–Lixouri. De federatie eist achterstallig loon en vernieuwing van de cao's en spreekt van grootschalige diefstal van loon van zeelieden op de veerlijnen bij Salamina; het voorstel van de werkgeversbond noemt ze een toonbeeld van provocatie. De rederijen moeten hun aanpassingen en annuleringen nog bekendmaken, en wie op die dagen wil reizen doet er volgens Kefalonia Press goed aan tijdig naar andere data te kijken.",
           "bron": "Kefalonia Press",
           "link": "https://www.kefaloniapress.gr/topika/politiki/article/915063/pno-demena-ta-ploia-21-kai-22-dekemvrioy/"
         },
@@ -124,12 +127,7 @@
           "datum": "2026-12-03",
           "tekst": "De Spaanse luchtvaartmaatschappij Iberia heeft Kefalonia opgenomen in haar zomerprogramma voor 2027. De vluchten beginnen op 18 juli en lopen tot 12 september, drie keer per week op dinsdag, donderdag en zondag; dat komt neer op 25 geplande aankomsten op het eiland als alle vluchten doorgaan. Kefalonia en Malta zijn de twee nieuwe bestemmingen in het Middellandse Zeegebied die Iberia aan haar net toevoegt. De lijn is niet nieuw: hij werd in november 2019 aangekondigd voor de zomer van 2020, ging door de pandemie niet door en startte uiteindelijk op 1 juli 2021 met twee vluchten per week. In haar aankondiging noemt Iberia Kefalonia het juweel van de Ionische Zee en zet ze Myrtos, Antisamos, Xi, Assos en Fiskardo in de etalage. Kefalonia Press wijst erop dat Madrid een belangrijk knooppunt is in het netwerk van Iberia naar Latijns-Amerika, zodat reizigers uit onder meer Argentinië, Brazilië, Mexico en Colombia via een overstap op het eiland kunnen komen.",
           "bron": "Kefalonia Press",
-          "link": "https://www.kefaloniapress.gr/topika/arthro/article/914735/episimo-i-iberia-syndeei-tin-kefalonia-me-ti/",
-          "foto": {
-            "url": "https://www.kefaloniapress.gr/wp-content/uploads/2026/12/iberia-kefalonia-summer-2027-ex-768x432.jpg",
-            "bijschrift": "Beeld bij de aankondiging van de lijn Madrid–Kefalonia voor de zomer van 2027",
-            "bron": "Kefalonia Press"
-          }
+          "link": "https://www.kefaloniapress.gr/topika/arthro/article/914735/episimo-i-iberia-syndeei-tin-kefalonia-me-ti/"
         },
         {
           "kop": "Aeroitalia begint in juli 2027 een lijn van Rome naar Kefalonia",
@@ -139,7 +137,7 @@
           "link": "https://www.kefaloniapress.gr/topika/oikonomia/article/915065/i-aeroitalia-erchetai-stin-kefalonia-to-kalokairi-toy/"
         },
         {
-          "kop": "Van Scandinavië houdt Kefalonia voor 2027 alleen de lijn uit Oslo over",
+          "kop": "Uit Scandinavië staat voor 2027 alleen de lijn uit Oslo in de planning",
           "datum": "2026-12-05",
           "tekst": "In de planning voor de zomer van 2027 staat tot nu toe maar één rechtstreekse verbinding met Scandinavië. Norwegian vliegt vanaf 19 juni elke zaterdag van Oslo Gardermoen naar Kefalonia, met vertrek om 10.35 uur, en diezelfde dag om 16.10 uur weer terug. Uit Zweden staat niets gepland: niet vanaf Stockholm, niet vanaf Göteborg en niet vanaf Malmö. Hetzelfde geldt voor Denemarken, waar ook Kopenhagen buiten het schema blijft, en voor Finland. Reizigers uit die landen kunnen het eiland alleen met een overstap bereiken. Kefalonia Focus noemt de lijn uit Oslo een goede zaak, maar vraagt wie er voor Kefalonia nieuwe luchtvaartmarkten binnenhaalt en vindt dat het eiland zich niet kan veroorloven hele markten buiten zijn vluchtkaart te laten.",
           "bron": "Kefalonia Focus",
@@ -148,7 +146,7 @@
         {
           "kop": "Israëlische hotelgroep Fattal koopt het Apostolata Resort bij Skala",
           "datum": "2026-12-02",
-          "tekst": "De Israëlische hotelgroep Fattal Holdings koopt het vijfsterrenhotel Apostolata Resort aan de zuidoostkant van Kefalonia, bij Skala. De overname wordt naar verwachting in januari 2027 afgerond, waarna het hotel verdergaat onder de naam Leonardo, de hoofdketen van de groep; dat meldt de Israëlische economische krant Globes. Het hotel heeft nu 185 kamers en er komen de komende maanden twaalf kamers bij. De aankoop maakt deel uit van een investeringsplan van 156,5 miljoen euro voor drie hotels in Griekenland, Frankrijk en het Verenigd Koninkrijk, waarvan ongeveer 133 miljoen voor de aankopen zelf en 23,5 miljoen voor verbouwing; bankleningen moeten ongeveer 65 procent van die kosten dekken. De groep kocht eerder dit jaar al The Bristol in Engeland en rondt in december de aankoop van het Renaissance Paris La Défense af.",
+          "tekst": "De Israëlische hotelgroep Fattal Holdings koopt het vijfsterrenhotel Apostolata Resort aan de zuidoostkant van Kefalonia, bij Skala. De overname wordt naar verwachting in januari 2027 afgerond, waarna het hotel verdergaat onder de naam Leonardo, de hoofdketen van de groep; dat meldt de Israëlische economische krant Globes. Het hotel heeft nu 185 kamers en volgens de plannen van de groep komen er de komende maanden twaalf bij. De aankoop maakt deel uit van een investeringsplan van 156,5 miljoen euro voor drie hotels in Griekenland, Frankrijk en het Verenigd Koninkrijk, waarvan ongeveer 133 miljoen voor de aankopen zelf en 23,5 miljoen voor verbouwing; bankleningen moeten ongeveer 65 procent van die kosten dekken. De groep kocht The Bristol in Engeland al en rondt in december de aankoop van het Renaissance Paris La Défense af.",
           "bron": "Kefalonia Focus",
           "link": "https://kefaloniafocus.com/tourism/2026/12/69631/",
           "foto": {
@@ -166,14 +164,14 @@
         {
           "kop": "Spyros Matiatos, wethouder van Argostoli voor Omala, overleden",
           "datum": "2026-12-01",
-          "tekst": "Spyros Matiatos, wethouder van de gemeente Argostoli, is overleden. Burgemeester Theofilos Michalatos noemde hem een actief bestuurder die zich zowel met de dorpen van Omala verbond als met het hele eiland, en schreef dat hij ook na het verlies van zijn kind zijn werk voor de gemeenschap bleef doen. Giannis Lykoudis, die sprak namens de raadsfractie Ischyri Kefalonia, zei dat Matiatos decennialang voorzitter van de gemeenschap Omala was, daarna gemeenteraadslid en wethouder van de toenmalige eenheidsgemeente Kefalonia, en vervolgens wethouder voor de gemeentelijke eenheid Omala in de gemeente Argostoli. Hij was medeoprichter van die fractie.",
+          "tekst": "Spyros Matiatos, wethouder van de gemeente Argostoli, is overleden. Burgemeester Theofilos Michalatos noemde hem een actief bestuurder die zich zowel met de dorpen van Omala verbond als met het hele eiland, en schreef dat hij ook na het verlies van zijn kind zijn werk voor de gemeenschap bleef doen. Giannis Lykoudis, fractievoorzitter van Ischyri Kefalonia, zei dat Matiatos tientallen jaren in het plaatselijk bestuur zat: als voorzitter van de gemeenschap Omala, als gemeenteraadslid en wethouder van de toenmalige eenheidsgemeente Kefalonia en als wethouder voor de gemeentelijke eenheid Omala in de gemeente Argostoli. Hij was medeoprichter van die fractie.",
           "bron": "Kefalonia Life",
           "link": "https://kefalonialife.gr/kefalonia/argostoli/2026/efyge-apo-ti-zoi-spyros-matiatos/"
         },
         {
           "kop": "Vicegouverneur vraagt uitzondering op de vervoersregels voor schapen en geiten",
           "datum": "2026-12-06",
-          "tekst": "Sotiris Kouris, vicegouverneur van de regio voor Kefalonia en Ithaka, heeft het ministerie van Landbouw gevraagd Kefalonia uit te zonderen van een nieuwe regel bij de bestrijding van schapenpokken. Die regel, uit een ministerieel stuk van 1 december, schrijft voor dat een vrachtwagen die dieren naar het slachthuis brengt alleen dieren van één bedrijf mag vervoeren. Op Kefalonia is in de afgelopen twaalf maanden geen enkel geval van schapenpokken vastgesteld, schrijft Kouris, en doordat de bedrijven maar weinig dieren tegelijk laten slachten, is een eigen wagen per bedrijf niet rendabel; de dieren moeten bovendien naar slachthuizen buiten het eiland, met de kosten van de overtocht erbij. Hij vraagt daarom dieren van meer dan één bedrijf in dezelfde wagen te mogen laden, op voorwaarde dat ze vooraf klinisch en in het laboratorium zijn onderzocht met een negatieve uitslag, dat de veterinaire dienst de rit goedkeurt, dat de dienst op de plaats van bestemming is ingelicht, dat de regels voor reiniging en ontsmetting strikt worden gevolgd en dat de wagen rechtstreeks naar het slachthuis rijdt. Het verzoek gaat niet over versoepeling van de maatregelen in het algemeen, benadrukt hij.",
+          "tekst": "Sotiris Kouris, vicegouverneur van de regio voor Kefalonia en Ithaka, heeft het ministerie van Landbouw gevraagd Kefalonia uit te zonderen van een nieuwe regel bij de bestrijding van schapenpokken. Die regel, uit een ministerieel stuk van 1 december, schrijft voor dat een vrachtwagen die dieren naar het slachthuis brengt alleen dieren van één bedrijf mag vervoeren. Op Kefalonia is in de afgelopen twaalf maanden geen enkel geval van schapenpokken vastgesteld, schrijft Kouris, en doordat de bedrijven maar weinig dieren tegelijk laten slachten, is een eigen wagen per bedrijf niet rendabel; de dieren moeten bovendien naar slachthuizen buiten het eiland, met de kosten van de overtocht erbij. Hij vraagt daarom dieren van meer dan één bedrijf in dezelfde wagen te mogen laden, onder zes voorwaarden, waaronder een laboratoriumtest vooraf met een negatieve uitslag, goedkeuring door de veterinaire dienst en een rechtstreekse rit naar het slachthuis. Het verzoek gaat niet over versoepeling van de maatregelen in het algemeen, benadrukt hij.",
           "bron": "Kefalonia Focus",
           "link": "https://kefaloniafocus.com/politics/autodioikisi/2026/12/69872/"
         },
@@ -193,7 +191,7 @@
         {
           "kop": "Onderzoek naar drie extra grotten van Sami moet in 2027 klaar zijn",
           "datum": "2026-12-03",
-          "tekst": "Het onderzoek voor het grottenpark van de gemeente Sami is in zijn tweede fase. Het gaat om de schachtgrot Agkalaki en de grot van de Agioi Theodoroi bij Poulata en om de grot van Zervati bij Karavomylos, die samen met Melissani en Drogarati de kern van één park moeten gaan vormen. Vorige week deed een ploeg onder leiding van hoogleraar Avraam Zelilidis van de geologie-afdeling van de universiteit van Patras metingen en opnames ter plaatse, om te bepalen welke ingrepen nodig zijn voor veilige toegang. Bij Agkalaki is de afdaling de grootste technische vraag; een van de mogelijkheden die wordt bekeken is een hangende trap in plaats van de tunnel die eerder was voorgesteld. Burgemeester Panagis Drakoulogkonas zegt dat de studies binnen 2027 af moeten zijn om het werk te kunnen onderbrengen in het programma Ionische Eilanden van het Europese fonds ESPA voor 2023 tot 2027. Het begon in maart 2024, toen de gemeente van de dienst voor paleoantropologie en speleologie een brief kreeg waarin voor het eerst zestien studies werden geëist voor de twee grotten die al open zijn.",
+          "tekst": "Het onderzoek voor het grottenpark van de gemeente Sami is in zijn tweede fase. Het gaat om de schachtgrot Agkalaki en de grot van de Agioi Theodoroi bij Poulata en om de grot van Zervati bij Karavomylos, die samen met Melissani en Drogarati de kern van één park moeten gaan vormen. Vorige week deed een ploeg onder leiding van hoogleraar Avraam Zelilidis van de geologie-afdeling van de universiteit van Patras metingen en opnames ter plaatse, om te bepalen welke ingrepen nodig zijn voor veilige toegang. Bij Agkalaki is de afdaling een van de grootste technische vragen; een van de mogelijkheden die wordt bekeken is een hangende trap in plaats van de tunnel die eerder was voorgesteld. Burgemeester Panagis Drakoulogkonas zegt dat de studies binnen 2027 af moeten zijn om het werk te kunnen onderbrengen in het programma Ionische Eilanden van het Europese fonds ESPA voor 2023 tot 2027. Het begon in maart 2024, toen de gemeente van de dienst voor paleoantropologie en speleologie een brief kreeg waarin voor het eerst zestien studies werden geëist voor de twee grotten die al open zijn.",
           "bron": "eKefalonia",
           "link": "https://ekefalonia.gr/prochoroun-entatika-oi-meletes-gia-to-spilaiologiko-parko-samis/"
         }
@@ -206,7 +204,7 @@
         {
           "kop": "Gedenkboek over de aardbevingen van 1953 wordt op 11 december opnieuw gepresenteerd",
           "datum": "2026-12-06",
-          "tekst": "De Argostolische afdeling van het Lykeio ton Ellinidon, een vereniging voor Griekse volkscultuur, presenteerde op 21 november in het cultureel centrum van Kourkoumelata samen met de stichting van Georgios en Mari Vergoti een gedenkboek over de aardbevingen van 1953, met als titel 'Steen die in de tijd bent overgebleven, spreek tot mij…'. Het boek telt vierhonderd bladzijden op een formaat van 24 bij 33 centimeter en is gedrukt bij uitgeverij Saitis; er werkten 79 personen en organisaties aan mee, in totaal meer dan tweehonderd mensen. De makers die erbij waren kregen die avond hun exemplaar. Voor wie niet kon komen houdt de afdeling op vrijdag 11 december om half zes een tweede bijeenkomst in de Evangelatos-zaal van theater Kefalos, met een presentatie, de uitreiking van de boeken aan de overige makers en zang van het koor voor Griekse traditionele muziek onder leiding van Lamprogiannis Pefanis.",
+          "tekst": "De Argostolische afdeling van het Lykeio ton Ellinidon, een vereniging voor Griekse volkscultuur, presenteerde op 21 november in het cultureel centrum van Kourkoumelata samen met de stichting van Georgios en Mari Vergoti een gedenkboek over de aardbevingen van 1953, met als titel 'Steen die in de tijd bent overgebleven, spreek tot mij…'. Het boek telt vierhonderd bladzijden op een formaat van 24 bij 33 centimeter en is gedrukt bij uitgeverij Saitis; er werkten 79 personen en organisaties aan mee, in totaal meer dan tweehonderd mensen. De makers die erbij waren kregen bij die presentatie hun exemplaar. Voor wie niet kon komen houdt de afdeling op vrijdag 11 december om half zes een tweede bijeenkomst in de Evangelatos-zaal van theater Kefalos, met een presentatie, de uitreiking van de boeken aan de overige makers en zang van het koor voor Griekse traditionele muziek onder leiding van Lamprogiannis Pefanis.",
           "bron": "Kefalonia Life",
           "link": "https://kefalonialife.gr/kefalonia/argostoli/2026/stis-11-dekemvrioy-ek-neoy-i-paroysiasi-vivliou-seismous-1953-lykeio-ellinidon-argostoli/"
         }
@@ -255,35 +253,89 @@
       "link": "https://kefaloniamagazine.gr/apopsi/ionia-nisia-energeiaki-ftoxeia-thermansi-258/"
     },
     {
-      "tekst": "Op de Ionische Eilanden brandde dit jaar 4.770 stremma af, 477 hectare, tegen 35.600 stremma het jaar ervoor: een daling van 86 procent. Het aantal branden liep terug van 247 naar 182, en in 2022 waren het er nog 397. Gouverneur Giannis Trepeklis schreef het toe aan snellere reacties, de voorbereiding van de diensten van de regio en de gemeenten en de directe inzet van blusvliegtuigen. Hij zei het op een overleg over civiele bescherming dat op 27 november in Kerkyra werd gehouden.",
+      "tekst": "Op de Ionische Eilanden brandde dit jaar 4.770 stremma af, 477 hectare, tegen 35.600 stremma het jaar ervoor: een daling van 86 procent. Het aantal branden liep terug van 247 naar 182, en in 2022 waren het er nog 397. Gouverneur Giannis Trepeklis schreef het toe aan snellere reacties, de voorbereiding van de diensten van de regio en de gemeenten en de directe hulp van vliegend materieel. Hij zei het op een overleg over civiele bescherming dat op 27 november in Kerkyra werd gehouden.",
       "bron": "eKefalonia",
       "link": "https://ekefalonia.gr/meiosi-86-stis-kamenes-ektaseis-to-2026-sta-ionia-nisia/"
     },
     {
-      "tekst": "Het stenen bruggetje bij het kerkje van de Agia Varvara in Prokopata dateert uit 1824. Het heeft één boog en overspant een beek die uitmondt in de baai van Argostoli. In de jaren zeventig is er een ijzeren constructie onder gezet om het te verstevigen. Foto's en tekst zijn van Alexandra Athenaki-Tzaki.",
+      "tekst": "Het stenen bruggetje bij het kerkje van de Agia Varvara in Prokopata dateert uit 1824. Het heeft één boog en overspant een beek die uitmondt in de baai van Argostoli. In de jaren zeventig is er een ijzeren constructie aan toegevoegd om het te verstevigen. Foto's en tekst zijn van Alexandra Athenaki-Tzaki.",
       "bron": "eKefalonia",
       "link": "https://ekefalonia.gr/apo-to-1824-to-gefyraki-tis-agias-varvaras-sta-prokopata/"
     }
   ],
   "agenda": [
-    { "datum": "ma 7 dec", "wat": "Argostoli: 25e vergadering van de gemeenteraad in theater Kefalos, 17.00 uur, met tien punten, waaronder deelname aan de landelijke actie van de koepel van Griekse gemeenten op 15 december" },
-    { "datum": "ma 7 dec", "wat": "Argostoli: veehouders en hun vereniging Perifani Kefalonia komen om 11.30 uur bijeen in het regiokantoor over de keuring en het vervoer van hun dieren" },
-    { "datum": "ma 7 dec t/m eind februari", "wat": "Argostoli: het Korgialenios-museum is wegens werkzaamheden gesloten voor publiek. Het kantoor blijft open en onderzoekers kunnen na afspraak bij de collecties en het archief; scholen kunnen vanaf 1 maart 2027 weer langskomen" },
-    { "datum": "wo 9 dec", "wat": "Argostoli: eerste werkplaats van de regio over de agrovoedingssector, 11.00 uur in de zaal van het regiokantoor, aanmelden vooraf" },
-    { "datum": "do 10 dec", "wat": "Omala: gratis preventief gezondheidsonderzoek in de plattelandspost, 9.00 tot 12.00 uur; de dag van 3 december ging niet door" },
-    { "datum": "vr 11 dec", "wat": "Argostoli: presentatie van het gedenkboek over de aardbevingen van 1953, 17.30 uur in de Evangelatos-zaal van theater Kefalos" },
-    { "datum": "za 12 dec", "wat": "Argostoli: aansteken van de kerstboom op het Vallianouplein, 18.00 uur, met de filharmonie Dionysios Lavrangas, het kinderkoor van de gemeente en muziek" },
-    { "datum": "zo 13 dec", "wat": "Argostoli: kerstconcert van de gemeente met zangeres Alexandra Bounatsa op het centrale plein; de begintijd is nog niet bekend" },
-    { "datum": "zo 13 dec", "wat": "Sami: kerstfeest op de basisschool, 12.00 uur. Divarata: aansteken van de kerstboom op het plein, 18.00 uur" },
-    { "datum": "ma 14 dec", "wat": "Argostoli: vertoning van de kerstfilm 'Red Alert' van de leerlingen van het gymnasium van Pastra, 10.00 uur in theater Kefalos" },
-    { "datum": "ma 14 dec", "wat": "Kerstrit van de club van luchtgekoelde Volkswagens van Kefalonia, 15.00 uur, ten bate van het weeshuis O Sotir" },
-    { "datum": "di 15 dec", "wat": "Argostoli: optocht van het arbeiderscentrum van Kefalonia en Ithaka tegen de rijksbegroting, 18.30 uur op het Vallianouplein" },
-    { "datum": "za 19 dec", "wat": "Divarata: muziekavond rond het laïko-lied met Dionysis Gonatas in het Polykentro Pylarou, 20.00 uur" },
-    { "datum": "ma 21 en di 22 dec", "wat": "Landelijke staking van 48 uur in de scheepvaart; alle veerverbindingen van Kefalonia en Ithaka worden geraakt" },
-    { "datum": "za 26 dec t/m vr 1 jan", "wat": "Divarata: kerstdorp op het plein, dagelijks van 11.00 tot 18.00 uur" },
-    { "datum": "zo 27 dec", "wat": "Argostoli: Santa Run, start 10.30 uur op het Kampanaplein, ongeveer 6,5 kilometer via het Lithostroto, de Katavothres en de vuurtoren van de Agioi Theodoroi, finish op het Vallianouplein; daarna kinderlopen tot twaalf jaar" },
-    { "datum": "wo 30 dec", "wat": "Argostoli: 'Mainos – Legenden en volksgeloof', een avond met beeld, muziek, film en theater in theater Kefalos, 20.30 uur" },
-    { "datum": "t/m vr 29 jan", "wat": "Producenten uit de Ionische Eilanden kunnen zich aanmelden voor gratis deelname aan de stand van de regio op de voedingsbeurs Food Expo en de wijnbeurs Oinorama, beide van 20 tot en met 22 maart 2027 in Athene" }
+    {
+      "datum": "ma 7 dec",
+      "wat": "Argostoli: 25e vergadering van de gemeenteraad in theater Kefalos, 17.00 uur, met tien punten, waaronder deelname aan de landelijke actie van de koepel van Griekse gemeenten op 15 december"
+    },
+    {
+      "datum": "ma 7 dec",
+      "wat": "Argostoli: veehouders en hun vereniging Perifani Kefalonia komen om 11.30 uur bijeen in het regiokantoor over de keuring en het vervoer van hun dieren"
+    },
+    {
+      "datum": "ma 7 dec t/m eind februari",
+      "wat": "Argostoli: het Korgialenios-museum is wegens werkzaamheden gesloten voor publiek. Het kantoor blijft open en onderzoekers kunnen na afspraak bij de collecties en het archief; scholen kunnen vanaf 1 maart 2027 weer langskomen"
+    },
+    {
+      "datum": "wo 9 dec",
+      "wat": "Argostoli: eerste werkplaats van de regio over de agrovoedingssector, 11.00 uur in de zaal van het regiokantoor, aanmelden vooraf"
+    },
+    {
+      "datum": "do 10 dec",
+      "wat": "Omala: gratis preventief gezondheidsonderzoek in de plattelandspost, 9.00 tot 12.00 uur; de dag van 3 december ging niet door"
+    },
+    {
+      "datum": "vr 11 dec",
+      "wat": "Argostoli: presentatie van het gedenkboek over de aardbevingen van 1953, 17.30 uur in de Evangelatos-zaal van theater Kefalos"
+    },
+    {
+      "datum": "za 12 dec",
+      "wat": "Argostoli: aansteken van de kerstboom op het Vallianouplein, 18.00 uur, met de filharmonie Dionysios Lavrangas, het kinderkoor van de gemeente en muziek"
+    },
+    {
+      "datum": "zo 13 dec",
+      "wat": "Argostoli: kerstconcert van de gemeente met zangeres Alexandra Bounatsa op het centrale plein; de begintijd is nog niet bekend"
+    },
+    {
+      "datum": "zo 13 dec",
+      "wat": "Sami: kerstfeest op de basisschool, 12.00 uur. Divarata: aansteken van de kerstboom op het plein, 18.00 uur"
+    },
+    {
+      "datum": "ma 14 dec",
+      "wat": "Argostoli: vertoning van de kerstfilm 'Red Alert' van de leerlingen van het gymnasium van Pastra, 10.00 uur in theater Kefalos"
+    },
+    {
+      "datum": "ma 14 dec",
+      "wat": "Kerstrit van de club van luchtgekoelde Volkswagens van Kefalonia, 15.00 uur, ten bate van het weeshuis O Sotir"
+    },
+    {
+      "datum": "di 15 dec",
+      "wat": "Argostoli: optocht van het arbeiderscentrum van Kefalonia en Ithaka tegen de rijksbegroting, 18.30 uur op het Vallianouplein"
+    },
+    {
+      "datum": "za 19 dec",
+      "wat": "Divarata: muziekavond rond het laïko-lied met Dionysis Gonatas in het Polykentro Pylarou, 20.00 uur"
+    },
+    {
+      "datum": "ma 21 en di 22 dec",
+      "wat": "Landelijke staking van 48 uur in de scheepvaart; naar verwachting worden alle veerverbindingen van Kefalonia en Ithaka geraakt"
+    },
+    {
+      "datum": "za 26 dec t/m vr 1 jan",
+      "wat": "Divarata: kerstdorp op het plein, dagelijks van 11.00 tot 18.00 uur"
+    },
+    {
+      "datum": "zo 27 dec",
+      "wat": "Argostoli: Santa Run, start 10.30 uur op het Kampanaplein, ongeveer 6,5 kilometer via het Lithostroto, de Katavothres en de vuurtoren van de Agioi Theodoroi, finish op het Vallianouplein; daarna kinderlopen tot twaalf jaar"
+    },
+    {
+      "datum": "wo 30 dec",
+      "wat": "Argostoli: 'Mainos – Legenden en volksgeloof', een avond met beeld, muziek, film en theater in theater Kefalos, 20.30 uur"
+    },
+    {
+      "datum": "t/m vr 29 jan",
+      "wat": "Producenten uit de Ionische Eilanden kunnen zich aanmelden voor gratis deelname aan de stand van de regio op de voedingsbeurs Food Expo en de wijnbeurs Oinorama, beide van 20 tot en met 22 maart 2027 in Athene"
+    }
   ],
   "weer": {
     "tekst": "De week begint koud en droog. Voor maandag 7 december verwacht Kefalonia Press zonneschijn met in de ochtend tijdelijk wolken, een middagtemperatuur van rond de tien graden en plaatselijk minima van twee tot vijf graden; de noordoostenwind van drie tot vijf beaufort zwakt in de loop van de dag af en maakt de kou vooral 's ochtends voelbaar. In Argostoli, Lixouri en de andere kustplaatsen is de ochtend guur, in de bergen en de dorpen van het binnenland kan het 's nachts en vroeg in de ochtend verder zakken. Dinsdag begint eveneens koud, met zwakkere wind, zonnige perioden en later meer bewolking. Het kantelpunt ligt in de tweede helft van de week: de voorspellingen wijzen op een geleidelijk stijgende temperatuur en een kans dat de regen terugkeert. De stortbuien die traditioneel bij de dagen van de Agia Varvara en de Agios Nikolaos horen, zijn dit jaar uitgebleven; de kou is er wel.",
@@ -297,22 +349,22 @@
       "link": "https://kefaloniafocus.com/%ce%bd%ce%b1%cf%85%cf%84%ce%b9%ce%bb%ce%b9%ce%b1/2026/12/69913/",
       "foto": {
         "url": "https://kefaloniafocus.com/wp-content/uploads/2026/12/IMG_8875-768x576.jpeg",
-        "bijschrift": "Een van de Italiaanse vissersboten aan de kade in Argostoli, naast een schip van de kustwacht",
+        "bijschrift": "Een van de Italiaanse vissersboten aan de kade in Argostoli",
         "bron": "Kefalonia Focus"
       }
     },
     {
-      "tekst": "Boven Prokopata is op zaterdag 5 december voor het eerst het terrein rond het ascetenverblijf van de Agios Gerasimos schoongemaakt, en ook de binnenkant ervan. Met het weghalen van de bramen en het doornstruweel verandert de plek van aanzien: het uitzicht is nu open tot aan de eerste huizen van de omgeving, en de begroeiing die er jarenlang verborgen lag komt tevoorschijn. Er is ook een plek gekozen voor het kruis, vlak voor het gebouwtje, waar het vanaf de weg van Razata te zien zal zijn. Nikos Sidiropoulos, die Kefalonia Press op de hoogte houdt, verwacht dat het nog maanden kan duren voordat het verblijf met zijn eigen stenen is hersteld, en zegt dat alle hulp welkom is.",
+      "tekst": "In Prokopata is op zaterdag 5 december voor het eerst het terrein rond het ascetenverblijf van de Agios Gerasimos schoongemaakt, en ook de binnenkant ervan. Met het weghalen van de bramen en het doornstruweel verandert de plek van aanzien: het uitzicht is nu open tot aan de eerste huizen van de omgeving, en de begroeiing die er jarenlang verborgen lag komt tevoorschijn. Er is ook een plek gekozen voor het kruis, vlak voor het gebouwtje, waar het vanaf de weg van Razata te zien zal zijn. Nikos Sidiropoulos, die Kefalonia Press op de hoogte houdt, verwacht dat het nog maanden kan duren voordat het verblijf met zijn eigen stenen is hersteld, en zegt dat alle hulp welkom is.",
       "bron": "Kefalonia Press",
       "link": "https://www.kefaloniapress.gr/topika/koinonika/article/915248/askitirio-agioy-gerasimoy-sta-prokopata-ta-vata-ypochoroyn/",
       "foto": {
         "url": "https://www.kefaloniapress.gr/wp-content/uploads/2026/12/askitirio-kkatharismos-ex2-768x515.webp",
-        "bijschrift": "Het terrein rond het ascetenverblijf bij Prokopata na de eerste schoonmaak, zaterdag 5 december",
+        "bijschrift": "Het terrein rond het ascetenverblijf in Prokopata na de eerste schoonmaak, zaterdag 5 december",
         "bron": "Kefalonia Press"
       }
     },
     {
-      "tekst": "In het bergdorp Agios Nikolaos, aan de voet van de Ainos, is zondagavond 6 december de kerstboom aangestoken. De verfraaiingsvereniging van het dorp en de voorzitter van de gemeenschap organiseerden het feest; de Kerstman deelde cadeautjes uit aan de kinderen en met hulp van zijn elfen staken ze samen de grote versierde boom aan. Daarna was er volop te eten en te drinken, verzorgd door de vrijwilligers van het dorp. Volgens Kefalonia Life hoefde de viering in dit kleine dorp niet onder te doen voor die in grotere plaatsen.",
+      "tekst": "In het bergdorp Agios Nikolaos, aan de voet van de Ainos, is zondagavond 6 december de kerstboom aangestoken. De verfraaiingsvereniging van het dorp en de voorzitter van de gemeenschap organiseerden het feest; de Kerstman deelde cadeautjes uit aan de kinderen en met hulp van zijn elfen staken ze samen de grote versierde boom aan. Daarna was er volop te eten en te drinken, verzorgd door de organisatoren en de vrijwilligers van het dorp. Volgens Kefalonia Life hoefde de viering in dit kleine dorp niet onder te doen voor die in grotere plaatsen.",
       "bron": "Kefalonia Life",
       "link": "https://kefalonialife.gr/kefalonia/argostoli/2026/anapse-to-christoygenniatiko-dentro-agio-nikolao-ainou-kefalonias/",
       "foto": {
@@ -322,5 +374,9 @@
       }
     }
   ],
-  "statistiek": { "bronnen": 14, "berichtenGescand": 1286, "relevant": 667 }
+  "statistiek": {
+    "bronnen": 14,
+    "berichtenGescand": 1286,
+    "relevant": 667
+  }
 }
